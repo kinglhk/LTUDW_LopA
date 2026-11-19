@@ -1,0 +1,9 @@
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\obj\Debug\ConsoleApplication1.csprojResolveAssemblyReference.cache
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+c:\users\hoc vien\documents\visual studio 2015\Projects\LTUD_LopA\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
+D:\DA24TTA\LTUD_LopA\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+D:\DA24TTA\LTUD_LopA\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+D:\DA24TTA\LTUD_LopA\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
